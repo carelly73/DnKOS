@@ -1,0 +1,397 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.5.4	//
+!_TAG_REVISION_NAME	MCHPTags	//
+!_TAG_REVISION_VERSION	6.0.1	//
+BOOL	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	59;"	t	line:59
+BOOL	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	62;"	t	line:62
+BUFF_SIZE::128	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	9;"	d	line:9	file:
+CheckStackUsage	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	132;"	f	line:132	signature:(OS_TCB *pTcb)
+DEFAULT_STK_SZ::(256)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	24;"	d	line:24	file:
+DPRINT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	499;"	p	line:499	signature:(const char *format, ...)
+DPRINT	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	319;"	f	line:319	signature:(const char *format, ...)
+DPRINTX	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	500;"	p	line:500	signature:(int task, int x, int y, const char *format, ...)
+DPRINTX	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	331;"	f	line:331	signature:(int task, int x, int y, const char *format, ...)
+ERR_OK::1	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	487;"	d	line:487
+ERR_TIMEOUT::0	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	486;"	d	line:486
+EVENT_MASK_1::(1<<0)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	13;"	d	line:13	file:
+EVENT_MASK_2::(1<<1)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	14;"	d	line:14	file:
+EVENT_MASK_3::(1<<2)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	15;"	d	line:15	file:
+EVENT_MASK_4::(1<<3)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	16;"	d	line:16	file:
+EVENT_MASK_5::(1<<4)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	17;"	d	line:17	file:
+EVENT_MASK_6::(1<<5)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	18;"	d	line:18	file:
+EVENT_MASK_7::(1<<6)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	19;"	d	line:19	file:
+EVENT_MASK_8::(1<<7)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	20;"	d	line:20	file:
+EVENT_MASK_TMR1::(1<<8)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	21;"	d	line:21	file:
+FEATURE_OS_MACRO_FUNCTION::1	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	90;"	d	line:90
+FWDTEN_OFF	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	8;"	v	line:8
+GetRealAddressFromJumpTable	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	77;"	f	line:77	signature:(UINT8 *retAddr, void (*func)(void))
+IESO_ON	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	6;"	v	line:6
+INT16	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	53;"	t	line:53
+INT32	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	57;"	t	line:57
+INT8	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	51;"	t	line:51
+JTAGEN_ON	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	9;"	v	line:9
+LARGE::64	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	19;"	d	line:19	file:
+LEFT::16	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	17;"	d	line:17	file:
+MOV	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\memread.s	11;"	l	line:11
+MSG1_Q_SIZE::16	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	23;"	d	line:23	file:
+MemRead	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	79;"	p	line:79	file:	signature:(UINT16 TablePage, UINT16 TableOffset)
+NOP	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\memread.s	12;"	l	line:12
+OS_CS_ENTER	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	106;"	f	line:106	signature:(void)
+OS_CS_ENTER	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	505;"	p	line:505	signature:(void)
+OS_CS_ENTER::	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	202;"	d	line:202
+OS_CS_EXIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	114;"	f	line:114	signature:(void)
+OS_CS_EXIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	506;"	p	line:506	signature:(void)
+OS_CS_EXIT::	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	203;"	d	line:203
+OS_DELAY	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	322;"	f	line:322	signature:(T_TIME timeOut)
+OS_DELAY	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	517;"	p	line:517	signature:(T_TIME timeOut)
+OS_DELAY::(__timeOut)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	263;"	d	line:263
+OS_DELAY_COND::(___cond){if(!___cond)OS_TASK_	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	249;"	d	line:249
+OS_EVT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	193;"	t	line:193
+OS_EVT_CLR	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	855;"	f	line:855	signature:(OS_EVT *evt, T_EVENT eventBit)
+OS_EVT_CLR	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	534;"	p	line:534	signature:(OS_EVT *evt, T_EVENT eventBit)
+OS_EVT_CLR::(__evt,__eventBit)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	295;"	d	line:295
+OS_EVT_CLR_IN_ISR::(___evt,___val){(___evt)->flag	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	274;"	d	line:274
+OS_EVT_SET	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	845;"	f	line:845	signature:(OS_EVT *evt, T_EVENT eventBit)
+OS_EVT_SET	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	533;"	p	line:533	signature:(OS_EVT *evt, T_EVENT eventBit)
+OS_EVT_SET::(__evt,__eventBit)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	285;"	d	line:285
+OS_EVT_SET_IN_ISR::(___evt,___val){(___evt)->flag	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	269;"	d	line:269
+OS_EVT_WAIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	866;"	f	line:866	signature:(OS_EVT *evt, T_EVENT compareMask)
+OS_EVT_WAIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	535;"	p	line:535	signature:(OS_EVT *evt, T_EVENT compareMask)
+OS_EVT_WAIT::(__evt,__compareMask)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	311;"	d	line:311
+OS_EVT_WAIT_TIME	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	880;"	f	line:880	signature:(OS_EVT *evt, T_EVENT cmpMask, T_TIME timeout)
+OS_EVT_WAIT_TIME	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	536;"	p	line:536	signature:(OS_EVT *evt, T_EVENT cmpMask, T_TIME timeout)
+OS_EVT_WAIT_TIME::(__evt,__cmpMask,__timeout)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	326;"	d	line:326
+OS_INIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	694;"	f	line:694	signature:(void)
+OS_INIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	509;"	p	line:509	signature:(void)
+OS_MSG	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	175;"	t	line:175
+OS_MSG_EMPTY::(___osMsgQ)((___osMsgQ)->msgUs	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	332;"	d	line:332
+OS_MSG_FULL::(___osMsgQ)((___osMsgQ)->msgUs	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	337;"	d	line:337
+OS_MSG_INIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	727;"	f	line:727	signature:(OS_MSG_Q *pOsMsgQ, OS_MSG *pOsMsgBase, UINT8 osMsgQSize)
+OS_MSG_INIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	520;"	p	line:520	signature:(OS_MSG_Q *pOsMsgQ, OS_MSG *pOsMsgBase, UINT8 osMsgQSize)
+OS_MSG_Q	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	185;"	t	line:185
+OS_MSG_RCV	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	797;"	f	line:797	signature:(OS_MSG_Q *pOsMsgQ, OS_MSG *pMsg)
+OS_MSG_RCV	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	527;"	p	line:527	signature:(OS_MSG_Q *pOsMsgQ, OS_MSG *pMsg)
+OS_MSG_RCV::(__pOsMsgQ,__pMsg)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	368;"	d	line:368
+OS_MSG_RCV_WAIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	823;"	f	line:823	signature:(OS_MSG_Q *pOsMsgQ, OS_MSG *msg, T_TIME timeOut)
+OS_MSG_RCV_WAIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	529;"	p	line:529	signature:(OS_MSG_Q *pOsMsgQ, OS_MSG *msg, T_TIME timeOut)
+OS_MSG_SEND	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	782;"	f	line:782	signature:(OS_MSG_Q *pOsMsgQ, OS_MSG *pMsg)
+OS_MSG_SEND	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	526;"	p	line:526	signature:(OS_MSG_Q *pOsMsgQ, OS_MSG *pMsg)
+OS_MSG_SEND::(__pOsMsgQ,__pMsg)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	353;"	d	line:353
+OS_MSG_SEND_WAIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	808;"	f	line:808	signature:(OS_MSG_Q *pOsMsgQ, OS_MSG *msg, T_TIME timeOut)
+OS_MSG_SEND_WAIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	528;"	p	line:528	signature:(OS_MSG_Q *pOsMsgQ, OS_MSG *msg, T_TIME timeOut)
+OS_MUT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	154;"	t	line:154
+OS_MUT_GET	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	999;"	f	line:999	signature:(OS_MUT *mut)
+OS_MUT_GET	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	545;"	p	line:545	signature:(OS_MUT *mut)
+OS_MUT_GET::(__mut)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	461;"	d	line:461
+OS_MUT_GET_WAIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	1037;"	f	line:1037	signature:(OS_MUT *mut, T_TIME timeOut)
+OS_MUT_GET_WAIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	547;"	p	line:547	signature:(OS_MUT *mut, T_TIME timeOut)
+OS_MUT_INIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	989;"	f	line:989	signature:(OS_MUT *mut)
+OS_MUT_INIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	544;"	p	line:544	signature:(OS_MUT *mut)
+OS_MUT_INIT::(__mut)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	441;"	d	line:441
+OS_MUT_REL	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	1019;"	f	line:1019	signature:(OS_MUT *mut)
+OS_MUT_REL	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	546;"	p	line:546	signature:(OS_MUT *mut)
+OS_MUT_REL::(__mut)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	483;"	d	line:483
+OS_PROFILE_TASK	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	157;"	f	line:157	signature:(void)
+OS_SEM	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	147;"	t	line:147
+OS_SEM_GET	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	911;"	f	line:911	signature:(OS_SEM *sema)
+OS_SEM_GET	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	539;"	p	line:539	signature:(OS_SEM *sema)
+OS_SEM_GET::(__sema)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	401;"	d	line:401
+OS_SEM_GET_WAIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	959;"	f	line:959	signature:(OS_SEM *sem, T_TIME timeOut)
+OS_SEM_GET_WAIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	540;"	p	line:540	signature:(OS_SEM *sem, T_TIME timeOut)
+OS_SEM_INIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	899;"	f	line:899	signature:(OS_SEM *sema, UINT32 maxCount, UINT8 initCount)
+OS_SEM_INIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	538;"	p	line:538	signature:(OS_SEM *sema, UINT32 maxCount, UINT8 initCount)
+OS_SEM_INIT::(__sema,__maxCount,__initCount	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	379;"	d	line:379
+OS_SEM_REL	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	946;"	f	line:946	signature:(OS_SEM *sema)
+OS_SEM_REL	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	542;"	p	line:542	signature:(OS_SEM *sema)
+OS_SEM_REL::(__sema)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	431;"	d	line:431
+OS_SEM_REL_IN_ISR	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	932;"	f	line:932	signature:(OS_SEM *sema)
+OS_SEM_REL_IN_ISR	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	541;"	p	line:541	signature:(OS_SEM *sema)
+OS_SEM_REL_IN_ISR::(__sema)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	414;"	d	line:414
+OS_TASK_GET_CUR_TCB::___pCurTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	216;"	d	line:216
+OS_TASK_INIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	332;"	f	line:332	signature:(OS_TCB *pTcb, void (*task)(void), const char *pTaskName, UINT32 *pStackBase, UINT32 stackSize, UINT8 priority)
+OS_TASK_INIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	512;"	p	line:512	signature:(OS_TCB *pTcb, void (*task)(void), const char *pTaskName, UINT32 *pStackBase, UINT32 stackSize, UINT8 priority)
+OS_TASK_RESUME	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	439;"	f	line:439	signature:(OS_TCB *tcb)
+OS_TASK_RESUME	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	516;"	p	line:516	signature:(OS_TCB *tcb)
+OS_TASK_RESUME::(__tcb)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	242;"	d	line:242
+OS_TASK_SCHEDULE	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	448;"	f	line:448	signature:(void)
+OS_TASK_SCHEDULE	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	511;"	p	line:511	signature:(void)
+OS_TASK_SUSPEND	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	426;"	f	line:426	signature:(OS_TCB *tcb)
+OS_TASK_SUSPEND	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	515;"	p	line:515	signature:(OS_TCB *tcb)
+OS_TASK_SUSPEND::(__tcb)	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	230;"	d	line:230
+OS_TASK_YIELD::(pTcb){if(!setjmp(pTcb->cntx))	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	210;"	d	line:210
+OS_TCB	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	140;"	t	line:140
+OS_TCB_TAG	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	118;"	s	line:118
+OS_TIME_GET::OS_TIME_GET32	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	95;"	d	line:95
+OS_TMR	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	168;"	t	line:168
+OS_TMR_CB	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	156;"	t	line:156
+OS_TMR_INIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	284;"	f	line:284	signature:(OS_TMR *pTmr, BOOL bOneShot, OS_TMR_CB timerCb)
+OS_TMR_INIT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	550;"	p	line:550	signature:(OS_TMR *pTmr, BOOL bOneShot, OS_TMR_CB timerCb)
+OS_TMR_START	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	294;"	f	line:294	signature:(OS_TMR *pTmr, T_TIME interval, OS_TMR_CB timerCb)
+OS_TMR_START	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	551;"	p	line:551	signature:(OS_TMR *pTmr, T_TIME interval, OS_TMR_CB timerCb)
+OS_TMR_STOP	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	311;"	f	line:311	signature:(OS_TMR *pTmr)
+OS_TMR_STOP	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	552;"	p	line:552	signature:(OS_TMR *pTmr)
+OS_TMR_TAG	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	158;"	s	line:158
+OS_TMR_TASK	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	202;"	f	line:202	signature:(void)
+OS_YIELD::{if(!___cs_count&&osSchedulerR	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	211;"	d	line:211
+PLUS::4	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	15;"	d	line:15	file:
+POSCMD_HS	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	7;"	v	line:7
+RETURN	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\memread.s	15;"	l	line:15
+SER_BUFF_SIZE::8192	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	10;"	d	line:10	file:
+SIGN::2	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	14;"	d	line:14	file:
+SPACE::8	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	16;"	d	line:16	file:
+SPECIAL::32	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	18;"	d	line:18	file:
+STACK_INIT_PATTERN::0xFDB97531	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	97;"	d	line:97
+TASK::(a)(1<<((a)-1))	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	11;"	d	line:11	file:
+TASK_ALL::0xFFFF	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	489;"	d	line:489
+TASK_MASK::0xFFFF	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	8;"	d	line:8	file:
+TASK_STS	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	116;"	t	line:116
+TBLRDH	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\memread.s	14;"	l	line:14
+TBLRDL	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\memread.s	13;"	l	line:13
+TS_DELAY	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	102;"	e	line:102
+TS_END	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	114;"	e	line:114
+TS_EVENT	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	103;"	e	line:103
+TS_EVENT_DELAY	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	104;"	e	line:104
+TS_MSG_WAIT_NOEMP	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	111;"	e	line:111
+TS_MSG_WAIT_NOEMP_DELAY	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	112;"	e	line:112
+TS_MSG_WAIT_NOFUL	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	109;"	e	line:109
+TS_MSG_WAIT_NOFUL_DELAY	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	110;"	e	line:110
+TS_MUTX	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	107;"	e	line:107
+TS_MUTX_DELAY	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	108;"	e	line:108
+TS_RUN	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	101;"	e	line:101
+TS_SEMA	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	105;"	e	line:105
+TS_SEMA_DELAY	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	106;"	e	line:106
+TS_SUSPEND	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	113;"	e	line:113
+T_EVENT::UINT32	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	94;"	d	line:94
+T_TIME::UINT32	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	93;"	d	line:93
+UINT16	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	52;"	t	line:52
+UINT32	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	56;"	t	line:56
+UINT8	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	50;"	t	line:50
+VAR	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	198;"	d	line:198
+VAR::static	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	196;"	d	line:196
+WAIT_EVT_MASK::(EVENT_MASK_1|EVENT_MASK_2|EVE	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	132;"	d	line:132	file:
+ZEROPAD::1	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	13;"	d	line:13	file:
+_CT_	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	120;"	d	line:120	file:
+_CT_	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	173;"	d	line:173	file:
+_CT_	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	189;"	d	line:189	file:
+_CT_	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	216;"	d	line:216	file:
+_CT_	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	236;"	d	line:236	file:
+_CT_	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	266;"	d	line:266	file:
+_CT_	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	291;"	d	line:291	file:
+_CT_	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	308;"	d	line:308	file:
+_CT_	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	326;"	d	line:326	file:
+_CT_	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	347;"	d	line:347	file:
+_CT_	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	384;"	d	line:384	file:
+_CT_::TASK(1)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	121;"	d	line:121	file:
+_CT_::TASK(10)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	348;"	d	line:348	file:
+_CT_::TASK(11)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	385;"	d	line:385	file:
+_CT_::TASK(2)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	174;"	d	line:174	file:
+_CT_::TASK(3)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	190;"	d	line:190	file:
+_CT_::TASK(4)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	217;"	d	line:217	file:
+_CT_::TASK(5)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	237;"	d	line:237	file:
+_CT_::TASK(6)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	267;"	d	line:267	file:
+_CT_::TASK(7)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	292;"	d	line:292	file:
+_CT_::TASK(8)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	309;"	d	line:309	file:
+_CT_::TASK(9)	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	327;"	d	line:327	file:
+_MemRead	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\memread.s	10;"	l	line:10
+__DNKOS_H__	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	46;"	d	line:46
+__OS_MSG_RCV	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	757;"	f	line:757	signature:(OS_MSG_Q *pOsMsgQ, OS_MSG *pMsg)
+__OS_MSG_RCV	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	524;"	p	line:524	signature:(OS_MSG_Q *pOsMsgQ, OS_MSG *pMsg)
+__OS_MSG_SEND	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	735;"	f	line:735	signature:(OS_MSG_Q *pOsMsgQ, OS_MSG *pMsg)
+__OS_MSG_SEND	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	523;"	p	line:523	signature:(OS_MSG_Q *pOsMsgQ, OS_MSG *pMsg)
+__OS_TMR_ADD	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	235;"	f	line:235	signature:(OS_TMR **head, OS_TMR *newNode)
+__OS_TMR_DEL	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	253;"	f	line:253	signature:(OS_TMR **head, OS_TMR *node)
+___cs_count	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	70;"	v	line:70
+___cs_mask	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	71;"	v	line:71
+___pCurTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	74;"	v	line:74
+_code	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	172;"	m	line:172
+_data	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	173;"	m	line:173
+_sprintf	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	279;"	f	line:279	signature:(char *buf, const char* fmt, ...)
+_vsprintf	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	138;"	f	line:138	signature:(char *buf, const char* fmt, va_list args)
+addr	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	81;"	l	line:81
+args	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	281;"	l	line:281
+bPeriod	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	163;"	m	line:163	struct:OS_TMR_TAG
+base	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	143;"	l	line:143
+c	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	336;"	l	line:336
+c	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	50;"	l	line:50
+cntx	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	120;"	m	line:120	struct:OS_TCB_TAG
+count	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	144;"	m	line:144
+count	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	115;"	l	line:115	file:
+count	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	178;"	l	line:178
+curTime	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	211;"	l	line:211
+curtime	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	162;"	l	line:162
+diff	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	162;"	l	line:162
+dig	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	51;"	l	line:51
+digits	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	23;"	v	line:23	file:
+dir	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	313;"	l	line:313
+evt1	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	27;"	v	line:27
+field_width	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	146;"	l	line:146
+flag	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	152;"	m	line:152
+flag	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	189;"	m	line:189
+flags	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	145;"	l	line:145
+funcAddr	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	82;"	l	line:82
+hwOscInit	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	62;"	f	line:62	signature:(void)
+hwPeripheralInit	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	87;"	f	line:87	signature:(void)
+hwTimer1Init	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	46;"	f	line:46	signature:( void )
+i	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	134;"	l	line:134
+i	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	395;"	l	line:395
+i	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	194;"	l	line:194
+i	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	241;"	l	line:241
+i	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	352;"	l	line:352
+i	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	142;"	l	line:142
+i	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	41;"	l	line:41
+i	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	52;"	l	line:52
+interval	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	161;"	m	line:161	struct:OS_TMR_TAG
+is_digit::(c)((c)>=(char)'0'&&(c)<=(char	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	21;"	d	line:21	file:
+len	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	141;"	l	line:141
+line	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	161;"	l	line:161
+main	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	401;"	f	line:401	signature:(void)
+mask	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	108;"	l	line:108
+mask	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	190;"	m	line:190
+maxCount	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	145;"	m	line:145
+msg	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	125;"	l	line:125
+msg	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	195;"	l	line:195
+msg1	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	31;"	v	line:31
+msgPtrRd	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	183;"	m	line:183	struct:tag_os_msg
+msgPtrWr	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	182;"	m	line:182	struct:tag_os_msg
+msgQ1	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	32;"	v	line:32
+msgTotalSize	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	181;"	m	line:181	struct:tag_os_msg
+msgUsedSize	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	180;"	m	line:180	struct:tag_os_msg
+mut	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	29;"	v	line:29
+n	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	281;"	l	line:281
+next	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	127;"	m	line:127	struct:OS_TCB_TAG
+next	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	165;"	m	line:165	struct:OS_TMR_TAG
+next	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	292;"	l	line:292
+no	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	207;"	l	line:207
+num	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	140;"	l	line:140
+number	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	48;"	f	line:48	file:	signature:(char *str, long num, char base, char size, char precision, char type)
+opCode	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	83;"	l	line:83
+osProfileTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	63;"	v	line:63
+osSchedulerCntx	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	47;"	v	line:47
+osSchedulerRun	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	50;"	v	line:50
+osTmrActive	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	55;"	v	line:55
+osTmrTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	53;"	v	line:53
+outMask	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	191;"	m	line:191
+outMask	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	126;"	l	line:126
+pBaseMsg	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	179;"	m	line:179	struct:tag_os_msg
+pCurTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	359;"	l	line:359
+pEvt	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	476;"	l	line:476
+pEvt	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	490;"	l	line:490
+pMut	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	550;"	l	line:550
+pMut	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	562;"	l	line:562
+pOsMsgQ	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	584;"	l	line:584
+pOsMsgQ	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	597;"	l	line:597
+pOsMsgQ	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	618;"	l	line:618
+pOsMsgQ	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	631;"	l	line:631
+pOsTcbListHead	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	48;"	v	line:48
+pOsTcbListTail	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	49;"	v	line:49
+pOsTmrListHead	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	54;"	v	line:54
+pOwner	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	151;"	m	line:151
+pPreTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	359;"	l	line:359
+pSem	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	512;"	l	line:512
+pSem	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	526;"	l	line:526
+pStackBase	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	132;"	m	line:132	struct:OS_TCB_TAG
+pTaskName	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	130;"	m	line:130	struct:OS_TCB_TAG
+pTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	1001;"	l	line:1001
+pTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	1021;"	l	line:1021
+pTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	1039;"	l	line:1039
+pTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	159;"	l	line:159
+pTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	324;"	l	line:324
+pTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	450;"	l	line:450
+pTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	784;"	l	line:784
+pTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	799;"	l	line:799
+pTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	810;"	l	line:810
+pTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	825;"	l	line:825
+pTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	868;"	l	line:868
+pTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	882;"	l	line:882
+pTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	921;"	l	line:921
+pTcb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	961;"	l	line:961
+pTmr	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	206;"	l	line:206
+per	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	160;"	l	line:160
+pos	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	313;"	l	line:313
+preStatus	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	122;"	m	line:122	struct:OS_TCB_TAG
+preTime	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	667;"	l	line:667
+preTime	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	124;"	m	line:124	struct:OS_TCB_TAG
+preTime	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	162;"	m	line:162	struct:OS_TMR_TAG
+precision	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	147;"	l	line:147
+pretime	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	162;"	l	line:162
+prev	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	166;"	m	line:166	struct:OS_TMR_TAG
+printfBuff	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	26;"	v	line:26
+priority	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	137;"	m	line:137	struct:OS_TCB_TAG
+qualifier	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	147;"	l	line:147
+runTime	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	129;"	m	line:129	struct:OS_TCB_TAG
+s	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	144;"	l	line:144
+sc	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	33;"	l	line:33
+sema	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	28;"	v	line:28
+serBuff	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	27;"	v	line:27
+serOut	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	290;"	f	line:290	signature:(char *buff, int size)
+serRd	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	28;"	v	line:28
+serWr	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	28;"	v	line:28
+sign	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	50;"	l	line:50
+skip_atoi	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	39;"	f	line:39	file:	signature:(const char **s)
+stackSize	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	133;"	m	line:133	struct:OS_TCB_TAG
+status	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	121;"	m	line:121	struct:OS_TCB_TAG
+stkProf	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	65;"	v	line:65
+stkSer	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	44;"	v	line:44
+stkTask1	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	33;"	v	line:33
+stkTask10	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	42;"	v	line:42
+stkTask11	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	43;"	v	line:43
+stkTask2	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	34;"	v	line:34
+stkTask3	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	35;"	v	line:35
+stkTask4	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	36;"	v	line:36
+stkTask5	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	37;"	v	line:37
+stkTask6	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	38;"	v	line:38
+stkTask7	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	39;"	v	line:39
+stkTask8	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	40;"	v	line:40
+stkTask9	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	41;"	v	line:41
+stkTmr	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	58;"	v	line:58
+str	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	144;"	l	line:144
+strnlen	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	31;"	f	line:31	signature:(const char *s, size_t count)
+sz	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	134;"	l	line:134
+sz	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	322;"	l	line:322
+sz	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	334;"	l	line:334
+tag_os_msg	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	177;"	s	line:177
+task	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	126;"	m	line:126	struct:OS_TCB_TAG
+task1	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	123;"	f	line:123	signature:(void)
+task10	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	370;"	f	line:370	signature:(void)
+task10_sub_depth_1	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	361;"	f	line:361	signature:(void)
+task10_sub_depth_2	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	350;"	f	line:350	signature:(void)
+task11	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	387;"	f	line:387	signature:(void)
+task2	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	176;"	f	line:176	signature:(void)
+task3	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	192;"	f	line:192	signature:(void)
+task4	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	219;"	f	line:219	signature:(void)
+task5	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	239;"	f	line:239	signature:(void)
+task6	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	269;"	f	line:269	signature:(void)
+task7	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	294;"	f	line:294	signature:(void)
+task8	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	311;"	f	line:311	signature:(void)
+task9	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	329;"	f	line:329	signature:(void)
+taskSer	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	306;"	f	line:306	signature:(void)
+tcb1	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	26;"	v	line:26
+tcb10	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	26;"	v	line:26
+tcb11	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	26;"	v	line:26
+tcb2	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	26;"	v	line:26
+tcb3	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	26;"	v	line:26
+tcb4	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	26;"	v	line:26
+tcb5	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	26;"	v	line:26
+tcb6	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	26;"	v	line:26
+tcb7	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	26;"	v	line:26
+tcb8	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	26;"	v	line:26
+tcb9	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	26;"	v	line:26
+tcbSer	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	26;"	v	line:26
+time	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	389;"	l	line:389
+timer1Cb	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	113;"	f	line:113	signature:(void)
+timerCb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	225;"	p	line:225	file:
+timerCb	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	160;"	m	line:160	struct:OS_TMR_TAG
+tmp	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	50;"	l	line:50
+tmr1	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	30;"	v	line:30
+total	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.c	160;"	l	line:160
+upper_digits	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	24;"	v	line:24	file:
+vArgs	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	321;"	l	line:321
+vArgs	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\vsprintf.c	333;"	l	line:333
+waitObj	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	125;"	m	line:125	struct:OS_TCB_TAG
+waitTime	D:\work\source\DnKOS\20150310_2.4.8\DnKOS\dnkos.h	123;"	m	line:123	struct:OS_TCB_TAG
+x	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	335;"	l	line:335
+y	D:\work\source\DnKOS\20150310_2.4.8\dsPIC33E_C30\main.c	335;"	l	line:335
