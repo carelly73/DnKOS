@@ -11,9 +11,9 @@ DnKOS is a lightning-fast, highly portable, non-preemptive cooperative real-time
 Most RTOS architectures rely heavily on architecture-specific assembly language (`.s` or `.asm`) for context switching. DnKOS breaks the mold. By utilizing a brilliant and highly optimized `setjmp` / `longjmp` mechanism, it delivers the flexibility of a multi-stack OS and the ultra-low memory footprint of a state-machine—**without a single line of assembly code.**
 
 ## ⚙️ Forged in the Hard Real-Time Trenches
-DnKOS was not created just as an academic exercise; it was forged in the grueling, hard real-time environment of **LTE PHY chip development**. 
+DnKOS was not created just as an academic exercise; it was forged in the grueling trenches of **commercial product development requiring hard real-time execution within microsecond (µs) deadlines**. 
 
-In physical-layer communication systems, preemptive RTOS jitter and wasteful 1ms timer-tick overheads are unacceptable—they mean the difference between a successful OFDM symbol and a dropped frame. You need a kernel that works *with* your Hardware Interrupts (ISRs), not against them. DnKOS was engineered to provide instantaneous, jitter-free cooperative scheduling that seamlessly bridges the gap between ultra-fast ISRs and application logic.
+In such extreme low-latency systems, preemptive RTOS jitter and wasteful 1ms timer-tick overheads are unacceptable—they mean the difference between a flawless operation and a critical system failure.
 
 ## 🔥 Key Features
 
